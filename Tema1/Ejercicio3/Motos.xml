@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Motos>
+    <Moto>
+        <Marca>Yamaha</Marca>
+        <Modelo>MT-07</Modelo>
+        <Año>2022</Año>
+        <Color>Negro</Color>
+        <Cilindrada>689cc</Cilindrada>
+    </Moto>
+    <Moto>
+        <Marca>Honda</Marca>
+        <Modelo>CB500F</Modelo>
+        <Año>2023</Año>
+        <Color>Rojo</Color>
+        <Cilindrada>471cc</Cilindrada>
+    </Moto>
+    <Moto>
+        <Marca>Kawasaki</Marca>
+        <Modelo>Ninja 650</Modelo>
+        <Año>2021</Año>
+        <Color>Verde</Color>
+        <Cilindrada>649cc</Cilindrada>
+    </Moto>
+    <Moto>
+        <Marca>Suzuki</Marca>
+        <Modelo>GSX-S750</Modelo>
+        <Año>2020</Año>
+        <Color>Azul</Color>
+        <Cilindrada>749cc</Cilindrada>
+    </Moto>
+    <Moto>
+        <Marca>BMW</Marca>
+        <Modelo>G 310 R</Modelo>
+        <Año>2024</Año>
+        <Color>Blanco</Color>
+        <Cilindrada>313cc</Cilindrada>
+    </Moto>
+</Motos>

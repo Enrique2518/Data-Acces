@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<coches>
+    <coche>
+        <marca>Tesla</marca>
+        <modelo>Model S</modelo>
+        <anio_fabricacion>2022</anio_fabricacion>
+        <potencia>1020</potencia>
+        <tipo>Eléctrico</tipo>
+    </coche>
+    <coche>
+        <marca>Ford</marca>
+        <modelo>Mustang</modelo>
+        <anio_fabricacion>1969</anio_fabricacion>
+        <potencia>290</potencia>
+        <tipo>Deportivo</tipo>
+    </coche>
+    <coche>
+        <marca>Chevrolet</marca>
+        <modelo>Camaro</modelo>
+        <anio_fabricacion>1970</anio_fabricacion>
+        <potencia>360</potencia>
+        <tipo>Deportivo</tipo>
+    </coche>
+    <coche>
+        <marca>BMW</marca>
+        <modelo>i8</modelo>
+        <anio_fabricacion>2019</anio_fabricacion>
+        <potencia>369</potencia>
+        <tipo>Híbrido</tipo>
+    </coche>
+    <coche>
+        <marca>Audi</marca>
+        <modelo>jjjjjjjjA4</modelo>
+        <anio_fabricacion>2021</anio_fabricacion>
+        <potencia>201</potencia>
+        <tipo>Sedán</tipo>
+    </coche>
+</coches>
